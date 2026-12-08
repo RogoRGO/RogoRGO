@@ -1,33 +1,21 @@
-<h1 align="center">Hey, I'm Rogo 👋</h1>
-<p align="center"><strong>IT Service Desk · Computer vision · Web &amp; mobile development</strong><br>Engineering student at the University of Oradea, Romania</p>
+<img src="./assets/profile-header.svg" width="100%" alt="Bogdan Rogojan (RogoRGO) — IT Service Desk and software projects">
 
-## About me
+I've worked in IT support for nearly a year while studying engineering at the University of Oradea. Two things I like building are tools that help me understand an image and apps I can use on my phone.
 
-I've spent nearly a year supporting users at an IT service desk alongside my engineering studies. For my bachelor's project, I'm building a system that detects people and animals on camera and sends a snapshot to an Android phone when an alert is triggered.
+[Find me on LinkedIn ↗](https://www.linkedin.com/in/rogojan-bogdan-174a5536a/)
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/rogojan-bogdan-174a5536a/)
+## Selected projects
 
-```python
-rogo = {
-    "github": "RogoRGO",
-    "languages": ["Python", "TypeScript"],
-    "currently_exploring": "Real-time object detection",
-}
-```
+### [Facial Similarity Search ↗](https://github.com/RogoRGO/AI_Project_University)
 
-## Featured projects
+Give the app a portrait and it finds the closest faces in CelebA. FaceNet turns each face into a 512-dimensional vector, and Streamlit displays the top matches.
 
-| Project | What you can do | Built with |
-| --- | --- | --- |
-| [**Facial Similarity Search**](https://github.com/RogoRGO/AI_Project_University) | Upload a photo and explore the closest matches in CelebA. The app compares faces using 512-dimensional embeddings. | Python, PyTorch, FaceNet, Streamlit |
-| [**AniTrackRN**](https://github.com/RogoRGO/AniTrackRN) | Keep track of what you're watching on the web or on your phone. The mobile app looks up anime on AniList and keeps your list and ratings available offline. | TypeScript, React, Vite, Expo |
+`Python` · `PyTorch` · `FaceNet` · `Streamlit`
 
-## Tools I use
+### [AniTrackRN ↗](https://github.com/RogoRGO/AniTrackRN)
 
-**Computer vision**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-BE452D?style=flat-square&logo=pytorch&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B72D40?style=flat-square&logo=streamlit&logoColor=white)
+An anime watchlist for the web and mobile. On the phone, I can look up a series on AniList, rate it, and check my saved list even when I'm offline.
 
-**Web & mobile**  
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-126782?style=flat-square&logo=react&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6446AB?style=flat-square&logo=vite&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-323646?style=flat-square&logo=expo&logoColor=white)
+`TypeScript` · `React` · `Vite` · `Expo`
 
-[Browse my repositories →](https://github.com/RogoRGO?tab=repositories)
+[All repositories →](https://github.com/RogoRGO?tab=repositories)
