@@ -9,10 +9,15 @@
 
 ### 👨‍💻 About me
 
-I've spent nearly a year helping users solve technical problems at an IT service desk. At university, I study both hardware and software. Alongside my electronics coursework, I've used Embarcadero tools for C and C++ and built Android APKs in Android Studio.
+I work at an IT service desk while studying computer engineering in Oradea. My background in customer support and back-office work at Datlas includes handling customer calls, processing data, and managing internal documents.
+
+At university, I've programmed in C and C++ with Embarcadero tools and built Android apps in Android Studio. My projects range from comparing faces in Python to wiring up a mini piano on an Arduino.
 
 ```python
 rogo = {
+    "main_language": "Python",
+    "editor": "VS Code",
+    "spoken_languages": ["Italian", "Romanian", "English"],
     "based_in": "Bihor, Romania",
     "interests": ["embedded systems", "computer vision", "mobile apps"],
 }
@@ -38,10 +43,10 @@ I've worked with physical **Arduino UNO R3 and R4 boards, including the UNO R4 W
 ### 🛠️ Tech stack
 
 **Languages & Core**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-496A83?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-653790?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-AA4333?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7246B8?style=flat-square&logo=kotlin&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-405976?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C](https://img.shields.io/badge/C-496A83?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C#](https://img.shields.io/badge/C%23-653790?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-AA4333?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7246B8?style=flat-square&logo=kotlin&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-405976?style=flat-square) ![MATLAB](https://img.shields.io/badge/MATLAB-A44D21?style=flat-square)
 
 **Backend, databases & containers**  
-![Node.js](https://img.shields.io/badge/Node.js-39753D?style=flat-square&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-176FA6?style=flat-square&logo=docker&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-376685?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-21617E?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-246B42?style=flat-square&logo=mongodb&logoColor=white) ![Oracle Database](https://img.shields.io/badge/Oracle_Database-AD382B?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-39753D?style=flat-square&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-176FA6?style=flat-square&logo=docker&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-376685?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-21617E?style=flat-square&logo=sqlite&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169A1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-246B42?style=flat-square&logo=mongodb&logoColor=white) ![Oracle Database](https://img.shields.io/badge/Oracle_Database-AD382B?style=flat-square) ![Oracle APEX](https://img.shields.io/badge/Oracle_APEX-983D37?style=flat-square)
 
 **Frontend & mobile**  
 ![React](https://img.shields.io/badge/React-146780?style=flat-square&logo=react&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-126C80?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-AE482E?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-6043A1?style=flat-square&logo=css&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-21596A?style=flat-square&logo=react&logoColor=white) ![Ionic](https://img.shields.io/badge/Ionic-325CAF?style=flat-square&logo=ionic&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-804590?style=flat-square&logo=figma&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-6446AB?style=flat-square&logo=vite&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-343847?style=flat-square&logo=expo&logoColor=white)
