@@ -27,8 +27,9 @@ rogo = {
 
 ### ⭐ Featured projects
 
-| Repository | What you can try |
+| Project | Overview |
 | --- | --- |
+| [**SpotIT**](https://github.com/SpotIT-project) · Team project | Residents report local issues, such as potholes or broken streetlights, and track the city's response. I worked on the [React frontend](https://github.com/SpotIT-project/spotit-frontend), adapting the sign-in, registration, and issue-reporting screens for mobile devices. |
 | [**Facial Similarity Search**](https://github.com/RogoRGO/AI_Project_University) | Upload a portrait and explore the closest matches in CelebA. FaceNet compares faces using 512-dimensional embeddings. |
 | [**AniTrackRN**](https://github.com/RogoRGO/AniTrackRN) | Look up anime on AniList, rate a series, and open your saved watchlist offline on your phone. |
 
