@@ -1,9 +1,11 @@
 <h1 align="center">Hey, I'm Rogo 👋</h1>
-<p align="center"><strong>Computer vision · Web &amp; mobile development</strong><br>Engineering student at the University of Oradea, Romania</p>
+<p align="center"><strong>IT Service Desk · Computer vision · Web &amp; mobile development</strong><br>Engineering student at the University of Oradea, Romania</p>
 
 ## About me
 
-I build apps around things I'm curious about. How does a model decide that two faces look alike? Can I still check my anime watchlist when my phone is offline? Both questions turned into projects you can try below.
+I've spent nearly a year supporting users at an IT service desk alongside my engineering studies. For my bachelor's project, I'm building a system that detects people and animals on camera and sends a snapshot to an Android phone when an alert is triggered.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/rogojan-bogdan-174a5536a/)
 
 ```python
 rogo = {
