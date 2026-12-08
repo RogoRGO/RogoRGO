@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-labelledby="title">
+  <title id="title">Bogdan Rogojan · RogoRGO · IT Service Desk and software projects</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0e2028"/><stop offset="1" stop-color="#142f36"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0%" y1="100%" x2="95%" y2="0%">
+      <stop stop-color="#368b92"/><stop offset=".49" stop-color="#83e9c6"/><stop offset="1" stop-color="#d1ef96"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="270" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="270" fill="url(#background)"/>
+    <g fill="none">
+    <path d="M 606.0 302 C 691.0 176.0, 784.0 264.0, 835.0 144.0 S 818.0 21.0, 957.0 -50" stroke="url(#ink)" stroke-width="1.4"/>
+    <path d="M 610.1 302 C 695.3 172.6, 789.0 265.3, 838.4 143.2 S 821.2 19.6, 960.7 -50" stroke="url(#ink)" stroke-width="1.4"/>
+    <path d="M 614.1 302 C 699.6 169.1, 794.1 266.7, 841.8 142.4 S 824.5 18.2, 964.3 -50" stroke="url(#ink)" stroke-width="1.4"/>
+    <path d="M 618.2 302 C 703.9 165.7, 799.1 268.0, 845.2 141.6 S 827.7 16.8, 968.0 -50" stroke="url(#ink)" stroke-width="1.5"/>
+    <path d="M 622.3 302 C 708.2 162.2, 804.2 269.3, 848.6 140.7 S 830.9 15.4, 971.6 -50" stroke="url(#ink)" stroke-width="1.5"/>
+    <path d="M 626.3 302 C 712.5 158.8, 809.2 270.6, 852.0 139.9 S 834.2 14.0, 975.3 -50" stroke="url(#ink)" stroke-width="1.5"/>
+    <path d="M 630.4 302 C 716.8 155.3, 814.3 272.0, 855.4 139.1 S 837.4 12.6, 978.9 -50" stroke="url(#ink)" stroke-width="1.5"/>
+    <path d="M 634.5 302 C 721.1 151.9, 819.3 273.3, 858.8 138.3 S 840.6 11.2, 982.6 -50" stroke="url(#ink)" stroke-width="1.5"/>
+    <path d="M 638.6 302 C 725.4 148.5, 824.4 274.6, 862.2 137.5 S 843.9 9.8, 986.2 -50" stroke="url(#ink)" stroke-width="1.6"/>
+    <path d="M 642.6 302 C 729.7 145.0, 829.4 275.9, 865.6 136.7 S 847.1 8.4, 989.9 -50" stroke="url(#ink)" stroke-width="1.6"/>
+    <path d="M 646.7 302 C 734.0 141.6, 834.5 277.3, 869.0 135.9 S 850.3 7.0, 993.5 -50" stroke="url(#ink)" stroke-width="1.6"/>
+    <path d="M 650.8 302 C 738.3 138.1, 839.5 278.6, 872.3 135.0 S 853.6 5.7, 997.2 -50" stroke="url(#ink)" stroke-width="1.6"/>
+    <path d="M 654.8 302 C 742.6 134.7, 844.6 279.9, 875.7 134.2 S 856.8 4.3, 1000.8 -50" stroke="url(#ink)" stroke-width="1.7"/>
+    <path d="M 658.9 302 C 746.9 131.3, 849.6 281.2, 879.1 133.4 S 860.0 2.9, 1004.5 -50" stroke="url(#ink)" stroke-width="1.7"/>
+    <path d="M 663.0 302 C 751.2 127.8, 854.7 282.6, 882.5 132.6 S 863.3 1.5, 1008.1 -50" stroke="url(#ink)" stroke-width="1.7"/>
+    <path d="M 667.0 302 C 755.5 124.4, 859.7 283.9, 885.9 131.8 S 866.5 0.1, 1011.8 -50" stroke="url(#ink)" stroke-width="1.7"/>
+    <path d="M 671.1 302 C 759.8 120.9, 864.7 285.2, 889.3 131.0 S 869.7 -1.3, 1015.4 -50" stroke="url(#ink)" stroke-width="1.7"/>
+    <path d="M 675.2 302 C 764.1 117.5, 869.8 286.5, 892.7 130.2 S 873.0 -2.7, 1019.1 -50" stroke="url(#ink)" stroke-width="1.8"/>
+    <path d="M 679.3 302 C 768.4 114.0, 874.8 287.9, 896.1 129.3 S 876.2 -4.1, 1022.7 -50" stroke="url(#ink)" stroke-width="1.8"/>
+    <path d="M 683.3 302 C 772.7 110.6, 879.9 289.2, 899.5 128.5 S 879.4 -5.5, 1026.4 -50" stroke="url(#ink)" stroke-width="1.8"/>
+    <path d="M 687.4 302 C 777.0 107.2, 884.9 290.5, 902.9 127.7 S 882.7 -6.9, 1030.0 -50" stroke="url(#ink)" stroke-width="1.8"/>
+    <path d="M 691.5 302 C 781.3 103.7, 890.0 291.8, 906.3 126.9 S 885.9 -8.3, 1033.7 -50" stroke="url(#ink)" stroke-width="1.8"/>
+    <path d="M 695.5 302 C 785.7 100.3, 895.0 293.2, 909.7 126.1 S 889.1 -9.7, 1037.3 -50" stroke="url(#ink)" stroke-width="1.9"/>
+    <path d="M 699.6 302 C 790.0 96.8, 900.1 294.5, 913.1 125.3 S 892.3 -11.1, 1041.0 -50" stroke="url(#ink)" stroke-width="1.9"/>
+    <path d="M 703.7 302 C 794.3 93.4, 905.1 295.8, 916.5 124.5 S 895.6 -12.5, 1044.6 -50" stroke="url(#ink)" stroke-width="1.9"/>
+    <path d="M 707.7 302 C 798.6 90.0, 910.2 297.1, 919.9 123.7 S 898.8 -13.9, 1048.3 -50" stroke="url(#ink)" stroke-width="1.9"/>
+    <path d="M 711.8 302 C 802.9 86.5, 915.2 298.5, 923.3 122.8 S 902.0 -15.3, 1051.9 -50" stroke="url(#ink)" stroke-width="1.9"/>
+    <path d="M 715.9 302 C 807.2 83.1, 920.3 299.8, 926.7 122.0 S 905.3 -16.7, 1055.6 -50" stroke="url(#ink)" stroke-width="2.0"/>
+    <path d="M 720.0 302 C 811.5 79.6, 925.3 301.1, 930.1 121.2 S 908.5 -18.1, 1059.2 -50" stroke="url(#ink)" stroke-width="2.0"/>
+    <path d="M 724.0 302 C 815.8 76.2, 930.3 302.4, 933.5 120.4 S 911.7 -19.5, 1062.9 -50" stroke="url(#ink)" stroke-width="2.0"/>
+    <path d="M 728.1 302 C 820.1 72.7, 935.4 303.8, 936.9 119.6 S 915.0 -20.9, 1066.5 -50" stroke="url(#ink)" stroke-width="2.0"/>
+    <path d="M 732.2 302 C 824.4 69.3, 940.4 305.1, 940.3 118.8 S 918.2 -22.3, 1070.2 -50" stroke="url(#ink)" stroke-width="2.0"/>
+    <path d="M 736.2 302 C 828.7 65.9, 945.5 306.4, 943.7 118.0 S 921.4 -23.7, 1073.8 -50" stroke="url(#ink)" stroke-width="2.1"/>
+    <path d="M 740.3 302 C 833.0 62.4, 950.5 307.7, 947.0 117.1 S 924.7 -25.0, 1077.5 -50" stroke="url(#ink)" stroke-width="2.1"/>
+    <path d="M 744.4 302 C 837.3 59.0, 955.6 309.1, 950.4 116.3 S 927.9 -26.4, 1081.1 -50" stroke="url(#ink)" stroke-width="2.1"/>
+    <path d="M 748.4 302 C 841.6 55.5, 960.6 310.4, 953.8 115.5 S 931.1 -27.8, 1084.8 -50" stroke="url(#ink)" stroke-width="2.1"/>
+    <path d="M 752.5 302 C 845.9 52.1, 965.7 311.7, 957.2 114.7 S 934.4 -29.2, 1088.4 -50" stroke="url(#ink)" stroke-width="2.2"/>
+    <path d="M 756.6 302 C 850.2 48.7, 970.7 313.0, 960.6 113.9 S 937.6 -30.6, 1092.1 -50" stroke="url(#ink)" stroke-width="2.2"/>
+    <path d="M 760.7 302 C 854.5 45.2, 975.8 314.4, 964.0 113.1 S 940.8 -32.0, 1095.7 -50" stroke="url(#ink)" stroke-width="2.2"/>
+    <path d="M 764.7 302 C 858.8 41.8, 980.8 315.7, 967.4 112.3 S 944.1 -33.4, 1099.4 -50" stroke="url(#ink)" stroke-width="2.2"/>
+    <path d="M 768.8 302 C 863.1 38.3, 985.9 317.0, 970.8 111.4 S 947.3 -34.8, 1103.0 -50" stroke="url(#ink)" stroke-width="2.2"/>
+    <path d="M 772.9 302 C 867.4 34.9, 990.9 318.3, 974.2 110.6 S 950.5 -36.2, 1106.7 -50" stroke="url(#ink)" stroke-width="2.3"/>
+    <path d="M 776.9 302 C 871.7 31.4, 996.0 319.7, 977.6 109.8 S 953.8 -37.6, 1110.3 -50" stroke="url(#ink)" stroke-width="2.3"/>
+    <path d="M 781.0 302 C 876.0 28.0, 1001.0 321.0, 981.0 109.0 S 957.0 -39.0, 1114.0 -50" stroke="url(#ink)" stroke-width="2.3"/>
+    </g>
+    <path d="M52 56h26" stroke="#9ce5c8" stroke-width="3"/>
+    <text x="89" y="61" fill="#b9e8d7" font-family="monospace" font-size="17" letter-spacing="2">ROGORGO</text>
+    <text x="47" y="157" fill="#faf6ea" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="70" letter-spacing="-3">Bogdan Rogojan</text>
+    <text x="52" y="208" fill="#cee0de" font-family="Arial, Helvetica, sans-serif" font-size="25">IT Service Desk &amp; software projects</text>
+  </g>
+</svg>
