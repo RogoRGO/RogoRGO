@@ -2,6 +2,8 @@
 <p align="center"><strong>IT Service Desk · Computer Engineering student at the University of Oradea</strong></p>
 
 <p align="center">
+  <a href="https://rogorgo.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit%20site-226D47?style=for-the-badge" alt="Visit my portfolio"></a>
+  &nbsp;
   <a href="https://www.linkedin.com/in/rogojan-bogdan-174a5536a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect on LinkedIn"></a>
   &nbsp;
   <a href="https://github.com/RogoRGO?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-6E56CF?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse my GitHub repositories"></a>
